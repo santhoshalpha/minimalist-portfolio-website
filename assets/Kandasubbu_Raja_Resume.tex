@@ -1,0 +1,91 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.55in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage{tikz}
+
+% Compact lists
+\setlist[itemize]{left=0pt,itemsep=2pt,topsep=2pt,partopsep=0pt,parsep=0pt}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{4pt}{3pt}
+
+\pagestyle{empty}
+
+\begin{document}
+
+% Border frame
+\begin{tikzpicture}[remember picture,overlay]
+  \draw[line width=0.4pt,rounded corners=4pt]
+    ($(current page.north west)+(0.3in,-0.3in)$) rectangle
+    ($(current page.south east)+(-0.3in,0.3in)$);
+\end{tikzpicture}
+
+\begin{center}
+{\Large \textbf{Kandasubbu Raja P}}\\[2pt]
+\textit{Backend Engineer --- Systems \& Scale}\\[2pt]
+\small Chennai, Tamil Nadu, India\\
+\href{mailto:santhoshpkraja2004@gmail.com}{santhoshpkraja2004@gmail.com} \;|\;
++91 9790809425 \;|\;
+\href{https://github.com/santhoshalpha}{github.com/santhoshalpha} \;|\;
+\href{https://linkedin.com/in/kandasubbu-raja}{linkedin.com/in/kandasubbu-raja}
+\end{center}
+
+\vspace{2pt}
+
+\section*{PROFILE}
+Backend engineer focused on building high-concurrency, failure-tolerant systems for real-time workloads. Experience designing Redis-backed queues, async pipelines, event-driven microservices, and PostgreSQL systems serving 1000+ DAUs. Strong intuition for backpressure, retries, idempotency, and latency optimization. Production-first mindset --- build for operability, not just deployment.
+
+\section*{CORE STRENGTHS}
+\textbf{Languages:} TypeScript, Python, Java, Node.js, Go (learning)\\
+\textbf{Distributed Systems:} Queues, workers, pub/sub, rate limiting, idempotency, backpressure handling, retries, partial failure handling\\
+\textbf{Messaging:} RabbitMQ concepts, Kafka fundamentals, at-least-once delivery, consumer groups\\
+\textbf{Databases:} PostgreSQL (indexing, query optimization, access patterns), MongoDB, Redis\\
+\textbf{Streaming \& Realtime:} WebSockets, async pipelines, event-driven architectures\\
+\textbf{Production Engineering:} Observability, structured logging, metrics, debugging latency spikes, race conditions, memory leaks, Docker, CI/CD, Linux
+
+\section*{EXPERIENCE}
+
+\textbf{Scope AI} --- Software Engineer Intern (Remote) \hfill Dec 2025 -- Present
+\begin{itemize}
+\item Designed Redis-backed job queues for high-volume AI inference workloads; implemented backpressure control, retry strategies, and failure recovery to prevent message pileups under load.
+\item Built async Node.js/TypeScript services processing large-scale conversational data, optimizing latency-critical paths in real-time pipelines.
+\item Added observability (structured logs, metrics) to debug production latency spikes and race conditions, improving system reliability.
+\item Collaborated with ML and infra teams to ship production-grade AI workflows with explicit cost/throughput trade-offs.
+\end{itemize}
+
+\textbf{Cradle Inc} --- Software Engineer Intern (Remote) \hfill Nov 2024 -- Oct 2025
+\begin{itemize}
+\item Owned backend architecture serving 1000+ DAUs; designed microservices, async processing flows, and transactional APIs from requirements to deployment.
+\item Optimized PostgreSQL indexing and query paths under concurrent load, reducing hot endpoint latency from ~450ms to ~180ms.
+\item Implemented rate limiting, idempotent APIs, and duplicate-safe event handling to tolerate retries and partial failures.
+\item Maintained 99.9\%+ uptime through structured logging, monitoring, and pragmatic reliability trade-offs.
+\end{itemize}
+
+\section*{PROJECTS}
+
+\textbf{Hybrid P2P Payment Server} --- Distributed Payments Architecture \hfill
+\href{https://github.com/santhoshalpha/Hybrid-p2p-payment-server}{GitHub}
+\begin{itemize}
+\item Designed a hybrid peer-to-peer + centralized settlement backend simulating real-world digital payment flows.
+\item Implemented idempotent transaction APIs, concurrency-safe balance updates, and duplicate-resistant processing under retry scenarios.
+\item Modeled transactional consistency, failure handling, and atomic state transitions to prevent double-spend conditions.
+\end{itemize}
+
+\textbf{Stock Market Analysis App} --- TypeScript, Async APIs \hfill
+\href{https://github.com/santhoshalpha/StocksApp}{GitHub}
+\begin{itemize}
+\item Built client-server architecture with rate-limited APIs and caching strategies to simulate real-time market data ingestion under burst traffic.
+\item Implemented async request handling and resilient fallbacks for unstable upstream services.
+\end{itemize}
+
+\section*{CERTIFICATIONS}
+AWS Cloud Practitioner || Google Generative AI || Udemy Data Analytics \\
+\section*{EDUCATION}
+\textbf{B.E. Electronics and Communication Engineering} \hfill 2022 -- 2026\\
+Saveetha Engineering College, Anna University
+
+\end{document}
