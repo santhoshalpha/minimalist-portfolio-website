@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Modern software developer portfolio template with responsive layout, animations, and accessible structure."
+    />
+    <title>Software Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="bg-orb orb-a" aria-hidden="true"></div>
+    <div class="bg-orb orb-b" aria-hidden="true"></div>
+
+    <header class="header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="logo" href="#home">DevPortfolio</a>
+        <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul id="menu" class="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero section">
+        <div class="container hero-layout reveal">
+          <p class="kicker">Software Developer Portfolio</p>
+          <h1>Building reliable products with thoughtful engineering.</h1>
+          <p class="subtitle">
+            This is a modern, reusable portfolio template for developers who want
+            to showcase impact, systems thinking, and product execution.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-ghost" href="assets/Kandasubbu_Raja_Resume.tex" download
+              >Download Resume</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container grid-two">
+          <article class="card reveal">
+            <h2>About</h2>
+            <p>
+              I design and build software that balances performance, maintainability,
+              and user value. My focus spans backend systems, APIs, distributed
+              workloads, and production observability.
+            </p>
+          </article>
+          <article class="card reveal delay-1">
+            <h2>What I Value</h2>
+            <ul>
+              <li>Clear architecture and ownership boundaries</li>
+              <li>Reliable systems under concurrency and failure</li>
+              <li>Measurable improvements in latency and stability</li>
+              <li>Practical collaboration across product and engineering</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Core Skills</h2>
+          <div class="skills-grid">
+            <article class="skill-chip reveal">Languages: TypeScript, Python, Java</article>
+            <article class="skill-chip reveal delay-1">Backend: Node.js, APIs, worker systems</article>
+            <article class="skill-chip reveal delay-2">Data: PostgreSQL, Redis, MongoDB</article>
+            <article class="skill-chip reveal">Architecture: event-driven, async pipelines</article>
+            <article class="skill-chip reveal delay-1">Reliability: retries, idempotency, rate limits</article>
+            <article class="skill-chip reveal delay-2">Ops: logging, metrics, Docker, CI/CD</article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Experience Highlights</h2>
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <h3>Software Engineer Intern · Scope AI (Y Combinator)</h3>
+              <p>
+                Built scalable queue-driven services and improved end-to-end pipeline
+                reliability for AI workloads in a fast-paced product environment.
+              </p>
+            </article>
+            <article class="timeline-item reveal delay-1">
+              <h3>Software Engineer Intern · Cradle Inc</h3>
+              <p>
+                Led backend execution from architecture to deployment, focusing on API
+                performance, database access patterns, and resilient event handling.
+              </p>
+            </article>
+            <article class="timeline-item reveal delay-2">
+              <h3>Mentor · TUF (Take U Forward)</h3>
+              <p>
+                Mentor developers on system design, backend fundamentals, and practical
+                engineering habits for long-term growth.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title reveal">Selected Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card reveal">
+              <span class="tag">Distributed Systems</span>
+              <h3>Hybrid Payment Backend</h3>
+              <p>
+                Modeled hybrid peer and centralized settlement flows with strong
+                consistency guarantees and safe retry behavior under failures.
+              </p>
+              <a href="https://github.com/santhoshalpha/Hybrid-p2p-payment-server" target="_blank" rel="noreferrer noopener">Open Repository</a>
+            </article>
+
+            <article class="project-card reveal delay-1">
+              <span class="tag">Realtime Data</span>
+              <h3>Market Analysis Platform</h3>
+              <p>
+                Built async data ingestion and caching layers to keep insights stable
+                during traffic bursts and intermittent upstream issues.
+              </p>
+              <a href="https://github.com/santhoshalpha/StocksApp" target="_blank" rel="noreferrer noopener">Open Repository</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container card reveal">
+          <h2>Let’s build something meaningful.</h2>
+          <p>
+            Open to backend, platform, and product engineering opportunities.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:santhoshpkraja2004@gmail.com">Email</a>
+            <a class="btn btn-ghost" href="https://linkedin.com/in/kandasubbu-raja" target="_blank" rel="noreferrer noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="https://github.com/santhoshalpha" target="_blank" rel="noreferrer noopener">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Software Developer Portfolio Template</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
